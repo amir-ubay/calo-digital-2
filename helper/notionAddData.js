@@ -2,7 +2,6 @@ import { Client } from "@notionhq/client";
 
 const notion = new Client({
   // auth: process.env.NOTION_TOKEN,
-  auth: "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"
 });
 
 // type RouteDetail = {
@@ -33,7 +32,6 @@ export async function notionAddData(data) {
     const response = await notion.pages.create({
       parent: {
         // database_id: process.env.NOTION_DATABASE_ID_DUPE,
-        database_id: "245ae2ac151180a7a5d8ce0f6d49365f"
       },
       properties: {
         "default-slug": {
